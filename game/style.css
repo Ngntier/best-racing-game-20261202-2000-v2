@@ -1,0 +1,64 @@
+/* Solar Flare Circuit — page chrome around the canvas. The game itself draws
+   its HUD on the canvas; this stylesheet only frames it and styles the
+   clickable buttons, so the interface stays off the road. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #0c0f16;
+  color: #f2f2f2;
+  font-family: Arial, Helvetica, sans-serif;
+}
+#wrap {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 10px 10px 4px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 3px solid #ffd23e;
+  border-radius: 10px;
+  background: #1c4d24;
+}
+#bar {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+#title {
+  font-weight: bold;
+  font-size: 20px;
+  color: #ffd23e;
+  letter-spacing: 1px;
+}
+#status {
+  font-size: 14px;
+  color: #c8c8c8;
+  font-variant-numeric: tabular-nums;
+}
+#buttons { margin-left: auto; display: flex; gap: 8px; }
+button {
+  font: bold 15px Arial, sans-serif;
+  color: #111;
+  background: #ffd23e;
+  border: none;
+  border-radius: 8px;
+  padding: 9px 16px;
+  cursor: pointer;
+}
+button:hover { background: #ffe27a; }
+#btn-restart, #btn-pause, #btn-mute {
+  background: #2a2f3a;
+  color: #f2f2f2;
+  border: 1px solid #555c68;
+}
+#btn-restart:hover, #btn-pause:hover, #btn-mute:hover { background: #3a4150; }
+#help {
+  margin: 8px 0 0;
+  font-size: 13px;
+  color: #9aa0ab;
+}
