@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solar Flare Circuit — a top-down racing game</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="wrap">
+  <canvas id="game" width="1280" height="800"></canvas>
+  <div id="bar">
+    <span id="title">☀️ SOLAR FLARE CIRCUIT</span>
+    <span id="status">title lap 1/3 pos 8/8 speed 0</span>
+    <span id="buttons">
+      <button id="btn-start" type="button">▶ START RACE</button>
+      <button id="btn-restart" type="button">↻ RESTART</button>
+      <button id="btn-pause" type="button">⏸ Pause</button>
+      <button id="btn-mute" type="button">🔊 Sound</button>
+    </span>
+  </div>
+  <p id="help">Drive with ↑ ↓ ← → or WASD · SPACE is the handbrake (drift the hairpin) · P pause · R restart · M mute · 3 laps, 8 cars, best lap counts.</p>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>
